@@ -1,17 +1,17 @@
-1. 시작하기 전에
-2. Dialog Kit 개발을 위한 준비
+[1. 시작하기 전에](https://github.com/gigagenieDmt/DialogKit-deploymentGuide/wiki/1.-%EC%8B%9C%EC%9E%91%ED%95%98%EA%B8%B0-%EC%A0%84%EC%97%90)
+[2. Dialog Kit 개발을 위한 준비](https://github.com/gigagenieDmt/DialogKit-deploymentGuide/wiki/2.-Dialog-Kit%EC%9D%84-%EC%9D%B4%EC%9A%A9%ED%95%98%EA%B8%B0-%EC%9C%84%ED%95%9C-%EC%A4%80%EB%B9%84)
 > 2.1 GiGA Genie Dialog Kit 개발 프로세스
 > 2.2 Dialog Kit 이용 기본 절차 
-3. 대화모델 관리(DMT) 이해하기
-> 3.1 어휘사전 등록하기
-> 3.2 인텐트 관리하기
-> 3.3 기본 어휘사전 관리하기
-4. 시험 서버에 대화모델 배포하기
-> 4.1 대화모델을 시험 서버에 배포하기
-> 4.2 시험서버에서 시뮬레이션 하기
-5. 서비스로직 관리하기
-> 5.1 코드 편집기 사용하기
-> 5.2 코드 편집기로 코딩하기
-> 5.3 시뮬레이터에서 서비스로직 확인하기
-6. 시험 서버에 서비스로직 배포하기
-7. FAQ (자주 묻는 질문)
+[3. 대화모델 관리(DMT) 이해하기](https://github.com/gigagenieDmt/DialogKit-deploymentGuide/wiki/3.-%EB%8C%80%ED%99%94%EB%AA%A8%EB%8D%B8-%EA%B4%80%EB%A6%AC(DMT)-%EB%A9%94%EB%89%B4-%EC%9D%B4%ED%95%B4%ED%95%98%EA%B8%B0)
+> [3.1 어휘사전 등록하기](https://github.com/gigagenieDmt/DialogKit-deploymentGuide/wiki/3.1-%EC%96%B4%ED%9C%98%EC%82%AC%EC%A0%84-%EB%93%B1%EB%A1%9D%ED%95%98%EA%B8%B0)
+> [3.2 인텐트 관리하기](https://github.com/gigagenieDmt/DialogKit-deploymentGuide/wiki/3.2-%EC%9D%B8%ED%85%90%ED%8A%B8-%EA%B4%80%EB%A6%AC%ED%95%98%EA%B8%B0)
+> [3.3 기본 어휘사전 관리하기](https://github.com/gigagenieDmt/DialogKit-deploymentGuide/wiki/3.3-%EA%B8%B0%EB%B3%B8-%EC%96%B4%ED%9C%98%EC%82%AC%EC%A0%84-%EA%B4%80%EB%A6%AC%ED%95%98%EA%B8%B0)
+[4. 시험 서버에 대화모델 배포하기](https://github.com/gigagenieDmt/DialogKit-deploymentGuide/wiki/4.-%EB%8C%80%ED%99%94%EB%AA%A8%EB%8D%B8%EC%9D%84-%EC%8B%9C%ED%97%98-%EC%84%9C%EB%B2%84%EC%97%90-%EB%B0%B0%ED%8F%AC%ED%95%98%EA%B8%B0)
+> [4.1 대화모델을 시험 서버에 배포하기](https://github.com/gigagenieDmt/DialogKit-deploymentGuide/wiki/4.1-%EB%8C%80%ED%99%94%EB%AA%A8%EB%8D%B8%EC%9D%84-%EC%8B%9C%ED%97%98-%EC%84%9C%EB%B2%84%EC%97%90-%EB%B0%B0%ED%8F%AC%ED%95%98%EA%B8%B0)
+> [4.2 시험서버에서 시뮬레이션 하기](https://github.com/gigagenieDmt/DialogKit-deploymentGuide/wiki/4.2-%EC%8B%9C%ED%97%98%EC%84%9C%EB%B2%84%EC%97%90%EC%84%9C-%EC%8B%9C%EB%AE%AC%EB%A0%88%EC%9D%B4%EC%85%98%ED%95%98%EA%B8%B0)
+[5. 서비스로직 관리하기](https://github.com/gigagenieDmt/DialogKit-deploymentGuide/wiki/5.-%EC%84%9C%EB%B9%84%EC%8A%A4%EB%A1%9C%EC%A7%81-%EA%B4%80%EB%A6%AC%ED%95%98%EA%B8%B0-(%EC%84%A0%ED%83%9D))
+> [5.1 코드 편집기 사용하기](https://github.com/gigagenieDmt/DialogKit-deploymentGuide/wiki/5.1-%EC%BD%94%EB%93%9C-%ED%8E%B8%EC%A7%91%EA%B8%B0-%EC%82%AC%EC%9A%A9%ED%95%98%EA%B8%B0)
+> [5.2 코드 편집기로 코딩하기](https://github.com/gigagenieDmt/DialogKit-deploymentGuide/wiki/5.2-%EC%BD%94%EB%93%9C-%ED%8E%B8%EC%A7%91%EA%B8%B0%EB%A1%9C-%EC%BD%94%EB%94%A9%ED%95%98%EA%B8%B0)
+> [5.3 시뮬레이터에서 서비스로직 확인하기](https://github.com/gigagenieDmt/DialogKit-deploymentGuide/wiki/5.3-%EC%8B%9C%EB%AE%AC%EB%A0%88%EC%9D%B4%ED%84%B0%EC%97%90%EC%84%9C-%EC%84%9C%EB%B9%84%EC%8A%A4%EB%A1%9C%EC%A7%81-%ED%99%95%EC%9D%B8%ED%95%98%EA%B8%B0)
+[6. 시험 서버에 서비스로직 배포하기](https://github.com/gigagenieDmt/DialogKit-deploymentGuide/wiki/6.-%EC%8B%9C%ED%97%98-%EC%84%9C%EB%B2%84%EC%97%90-%EC%84%9C%EB%B9%84%EC%8A%A4%EB%A1%9C%EC%A7%81-%EB%B0%B0%ED%8F%AC%ED%95%98%EA%B8%B0)
+[7. FAQ (자주 묻는 질문)](https://github.com/gigagenieDmt/DialogKit-deploymentGuide/wiki/7.-FAQ-(%EC%9E%90%EC%A3%BC-%EB%AC%BB%EB%8A%94-%EC%A7%88%EB%AC%B8))
