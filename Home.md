@@ -10,7 +10,7 @@
 
 > [3.3 대화모델 시뮬레이터](https://github.com/gigagenieDmt/DialogKit-deploymentGuide/wiki/3.3-%EB%8C%80%ED%99%94%EB%AA%A8%EB%8D%B8-%EC%8B%9C%EB%AE%AC%EB%A0%88%EC%9D%B4%ED%84%B0)
 
-[4. 시험 서버에 대화모델 배포하기](https://github.com/gigagenieDmt/DialogKit-deploymentGuide/wiki/4.-%EB%8C%80%ED%99%94%EB%AA%A8%EB%8D%B8%EC%9D%84-%EC%8B%9C%ED%97%98-%EC%84%9C%EB%B2%84%EC%97%90-%EB%B0%B0%ED%8F%AC%ED%95%98%EA%B8%B0)
+[4. 대화모델 관리(확장 대화모델 메뉴)](https://github.com/gigagenieDmt/DialogKit-deploymentGuide/wiki/4.-%EB%8C%80%ED%99%94%EB%AA%A8%EB%8D%B8-%EA%B4%80%EB%A6%AC(%ED%99%95%EC%9E%A5-%EB%8C%80%ED%99%94%EB%AA%A8%EB%8D%B8-%EB%A9%94%EB%89%B4))
 
 > [4.1 대화모델을 시험 서버에 배포하기](https://github.com/gigagenieDmt/DialogKit-deploymentGuide/wiki/4.1-%EB%8C%80%ED%99%94%EB%AA%A8%EB%8D%B8%EC%9D%84-%EC%8B%9C%ED%97%98-%EC%84%9C%EB%B2%84%EC%97%90-%EB%B0%B0%ED%8F%AC%ED%95%98%EA%B8%B0)
 
