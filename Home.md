@@ -2,10 +2,6 @@
 
 [2. Dialog Kit 개발을 위한 준비](https://github.com/gigagenieDmt/DialogKit-deploymentGuide/wiki/2.-Dialog-Kit%EC%9D%84-%EC%9D%B4%EC%9A%A9%ED%95%98%EA%B8%B0-%EC%9C%84%ED%95%9C-%EC%A4%80%EB%B9%84)
 
-> 2.1 GiGA Genie Dialog Kit 개발 프로세스
-
-> 2.2 Dialog Kit 이용 기본 절차 
-
 [3. 대화모델 관리(DMT) 이해하기](https://github.com/gigagenieDmt/DialogKit-deploymentGuide/wiki/3.-%EB%8C%80%ED%99%94%EB%AA%A8%EB%8D%B8-%EA%B4%80%EB%A6%AC(DMT)-%EB%A9%94%EB%89%B4-%EC%9D%B4%ED%95%B4%ED%95%98%EA%B8%B0)
 
 > [3.1 어휘사전 등록하기](https://github.com/gigagenieDmt/DialogKit-deploymentGuide/wiki/3.1-%EC%96%B4%ED%9C%98%EC%82%AC%EC%A0%84-%EB%93%B1%EB%A1%9D%ED%95%98%EA%B8%B0)
