@@ -20,14 +20,8 @@
 
 > [4.4 시나리오 대화모델](https://github.com/gigagenieDmt/DialogKit-deploymentGuide/wiki/4.4.-%EC%8B%9C%EB%82%98%EB%A6%AC%EC%98%A4-%EB%8C%80%ED%99%94%EB%AA%A8%EB%8D%B8)
 
-[5. 시험 환경 및 운영 환경 배포](https://github.com/gigagenieDmt/DialogKit-deploymentGuide/wiki/5.-%EC%84%9C%EB%B9%84%EC%8A%A4%EB%A1%9C%EC%A7%81-%EA%B4%80%EB%A6%AC%ED%95%98%EA%B8%B0-(%EC%84%A0%ED%83%9D))
+[5. 시험 환경 및 운영 환경 배포](https://github.com/gigagenieDmt/DialogKit-deploymentGuide/wiki/5.-%EC%8B%9C%ED%97%98-%ED%99%98%EA%B2%BD-%EB%B0%8F-%EC%9A%B4%EC%98%81-%ED%99%98%EA%B2%BD-%EB%B0%B0%ED%8F%AC)
 
-> [5.1 코드 편집기 사용하기](https://github.com/gigagenieDmt/DialogKit-deploymentGuide/wiki/5.1-%EC%BD%94%EB%93%9C-%ED%8E%B8%EC%A7%91%EA%B8%B0-%EC%82%AC%EC%9A%A9%ED%95%98%EA%B8%B0)
-
-> [5.2 코드 편집기로 코딩하기](https://github.com/gigagenieDmt/DialogKit-deploymentGuide/wiki/5.2-%EC%BD%94%EB%93%9C-%ED%8E%B8%EC%A7%91%EA%B8%B0%EB%A1%9C-%EC%BD%94%EB%94%A9%ED%95%98%EA%B8%B0)
-
-> [5.3 시뮬레이터에서 서비스로직 확인하기](https://github.com/gigagenieDmt/DialogKit-deploymentGuide/wiki/5.3-%EC%8B%9C%EB%AE%AC%EB%A0%88%EC%9D%B4%ED%84%B0%EC%97%90%EC%84%9C-%EC%84%9C%EB%B9%84%EC%8A%A4%EB%A1%9C%EC%A7%81-%ED%99%95%EC%9D%B8%ED%95%98%EA%B8%B0)
-
-[6. 시험 서버에 서비스로직 배포하기](https://github.com/gigagenieDmt/DialogKit-deploymentGuide/wiki/6.-%EC%8B%9C%ED%97%98-%EC%84%9C%EB%B2%84%EC%97%90-%EC%84%9C%EB%B9%84%EC%8A%A4%EB%A1%9C%EC%A7%81-%EB%B0%B0%ED%8F%AC%ED%95%98%EA%B8%B0)
+[6. 통합 시험](https://github.com/gigagenieDmt/DialogKit-deploymentGuide/wiki/6.-%EC%8B%9C%ED%97%98-%EC%84%9C%EB%B2%84%EC%97%90-%EC%84%9C%EB%B9%84%EC%8A%A4%EB%A1%9C%EC%A7%81-%EB%B0%B0%ED%8F%AC%ED%95%98%EA%B8%B0)
 
 [7. FAQ (자주 묻는 질문)](https://github.com/gigagenieDmt/DialogKit-deploymentGuide/wiki/7.-FAQ-(%EC%9E%90%EC%A3%BC-%EB%AC%BB%EB%8A%94-%EC%A7%88%EB%AC%B8))
