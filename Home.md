@@ -22,6 +22,6 @@
 
 [5. 시험 환경 및 운영 환경 배포](https://github.com/gigagenieDmt/DialogKit-deploymentGuide/wiki/5.-%EC%8B%9C%ED%97%98-%ED%99%98%EA%B2%BD-%EB%B0%8F-%EC%9A%B4%EC%98%81-%ED%99%98%EA%B2%BD-%EB%B0%B0%ED%8F%AC)
 
-[6. 통합 시험](https://github.com/gigagenieDmt/DialogKit-deploymentGuide/wiki/6.-%EC%8B%9C%ED%97%98-%EC%84%9C%EB%B2%84%EC%97%90-%EC%84%9C%EB%B9%84%EC%8A%A4%EB%A1%9C%EC%A7%81-%EB%B0%B0%ED%8F%AC%ED%95%98%EA%B8%B0)
+[6. 통합 시험](https://github.com/gigagenieDmt/DialogKit-deploymentGuide/wiki/6.-%ED%86%B5%ED%95%A9-%EC%8B%9C%ED%97%98)
 
 [7. FAQ (자주 묻는 질문)](https://github.com/gigagenieDmt/DialogKit-deploymentGuide/wiki/7.-FAQ-(%EC%9E%90%EC%A3%BC-%EB%AC%BB%EB%8A%94-%EC%A7%88%EB%AC%B8))
