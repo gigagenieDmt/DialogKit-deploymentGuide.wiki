@@ -6,7 +6,7 @@
 
 > [3.1 어휘사전 관리](https://github.com/gigagenieDmt/DialogKit-deploymentGuide/wiki/3.1-%EC%96%B4%ED%9C%98%EC%82%AC%EC%A0%84-%EA%B4%80%EB%A6%AC)
 
-> [3.2 인텐트 관리](https://github.com/gigagenieDmt/DialogKit-deploymentGuide/wiki/3.2-%EC%9D%B8%ED%85%90%ED%8A%B8-%EA%B4%80%EB%A6%AC%ED%95%98%EA%B8%B0)
+> [3.2 인텐트 관리](https://github.com/gigagenieDmt/DialogKit-deploymentGuide/wiki/3.2-%EC%9D%B8%ED%85%90%ED%8A%B8-%EA%B4%80%EB%A6%AC)
 
 > [3.3 대화모델 시뮬레이터](https://github.com/gigagenieDmt/DialogKit-deploymentGuide/wiki/3.3-%EA%B8%B0%EB%B3%B8-%EC%96%B4%ED%9C%98%EC%82%AC%EC%A0%84-%EA%B4%80%EB%A6%AC%ED%95%98%EA%B8%B0)
 
