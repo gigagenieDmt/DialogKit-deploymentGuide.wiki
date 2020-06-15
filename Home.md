@@ -4,7 +4,7 @@
 
 [3. 대화모델 관리(기본 대화모델 메뉴)](https://github.com/gigagenieDmt/DialogKit-deploymentGuide/wiki/3.-%EB%8C%80%ED%99%94%EB%AA%A8%EB%8D%B8-%EA%B4%80%EB%A6%AC(DMT)-%EB%A9%94%EB%89%B4-%EC%9D%B4%ED%95%B4%ED%95%98%EA%B8%B0)
 
-> [3.1 어휘사전 관리](https://github.com/gigagenieDmt/DialogKit-deploymentGuide/wiki/3.1-%EC%96%B4%ED%9C%98%EC%82%AC%EC%A0%84-%EB%93%B1%EB%A1%9D%ED%95%98%EA%B8%B0)
+> [3.1 어휘사전 관리](https://github.com/gigagenieDmt/DialogKit-deploymentGuide/wiki/3.1-%EC%96%B4%ED%9C%98%EC%82%AC%EC%A0%84-%EA%B4%80%EB%A6%AC)
 
 > [3.2 인텐트 관리](https://github.com/gigagenieDmt/DialogKit-deploymentGuide/wiki/3.2-%EC%9D%B8%ED%85%90%ED%8A%B8-%EA%B4%80%EB%A6%AC%ED%95%98%EA%B8%B0)
 
