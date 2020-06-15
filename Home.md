@@ -14,7 +14,7 @@
 
 > [4.1 인텐트 답변 관리](https://github.com/gigagenieDmt/DialogKit-deploymentGuide/wiki/4.1-%EC%9D%B8%ED%85%90%ED%8A%B8-%EB%8B%B5%EB%B3%80-%EA%B4%80%EB%A6%AC)
 
-> [4.2 시험서버에서 시뮬레이션 하기](https://github.com/gigagenieDmt/DialogKit-deploymentGuide/wiki/4.2-%EC%8B%9C%ED%97%98%EC%84%9C%EB%B2%84%EC%97%90%EC%84%9C-%EC%8B%9C%EB%AE%AC%EB%A0%88%EC%9D%B4%EC%85%98%ED%95%98%EA%B8%B0)
+> [4.2 저장 대화모델 관리](https://github.com/gigagenieDmt/DialogKit-deploymentGuide/wiki/4.2-%EC%A0%80%EC%9E%A5-%EB%8C%80%ED%99%94%EB%AA%A8%EB%8D%B8-%EA%B4%80%EB%A6%AC)
 
 [5. 서비스로직 관리하기](https://github.com/gigagenieDmt/DialogKit-deploymentGuide/wiki/5.-%EC%84%9C%EB%B9%84%EC%8A%A4%EB%A1%9C%EC%A7%81-%EA%B4%80%EB%A6%AC%ED%95%98%EA%B8%B0-(%EC%84%A0%ED%83%9D))
 
