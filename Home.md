@@ -2,7 +2,7 @@
 
 [2. DialogKit을 이용하기 위한 준비](https://github.com/gigagenieDmt/DialogKit-deploymentGuide/wiki/3.-%EB%8C%80%ED%99%94%EB%AA%A8%EB%8D%B8-%EA%B4%80%EB%A6%AC(%EA%B8%B0%EB%B3%B8-%EB%8C%80%ED%99%94%EB%AA%A8%EB%8D%B8-%EB%A9%94%EB%89%B4))
 
-[3. 대화모델 관리(기본 대화모델 메뉴)](https://github.com/gigagenieDmt/DialogKit-deploymentGuide/wiki/3.-%EB%8C%80%ED%99%94%EB%AA%A8%EB%8D%B8-%EA%B4%80%EB%A6%AC(DMT)-%EB%A9%94%EB%89%B4-%EC%9D%B4%ED%95%B4%ED%95%98%EA%B8%B0)
+[3. 대화모델 관리(기본 대화모델 메뉴)](https://github.com/gigagenieDmt/DialogKit-deploymentGuide/wiki/3.-%EB%8C%80%ED%99%94%EB%AA%A8%EB%8D%B8-%EA%B4%80%EB%A6%AC(%EA%B8%B0%EB%B3%B8-%EB%8C%80%ED%99%94%EB%AA%A8%EB%8D%B8-%EB%A9%94%EB%89%B4))
 
 > [3.1 어휘사전 관리](https://github.com/gigagenieDmt/DialogKit-deploymentGuide/wiki/3.1-%EC%96%B4%ED%9C%98%EC%82%AC%EC%A0%84-%EA%B4%80%EB%A6%AC)
 
