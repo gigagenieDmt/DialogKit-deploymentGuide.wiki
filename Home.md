@@ -17,9 +17,9 @@
 > [4.2 저장 대화모델 관리](https://github.com/gigagenieDmt/DialogKit-deploymentGuide/wiki/4.2-%EC%A0%80%EC%9E%A5-%EB%8C%80%ED%99%94%EB%AA%A8%EB%8D%B8-%EA%B4%80%EB%A6%AC)
 
 > [4.3 도메인별 대화모델 템플릿](https://github.com/gigagenieDmt/DialogKit-deploymentGuide/wiki/4.3.-%EB%8F%84%EB%A9%94%EC%9D%B8%EB%B3%84-%EB%8C%80%ED%99%94%EB%AA%A8%EB%8D%B8-%ED%85%9C%ED%94%8C%EB%A6%BF)
-
+<!--
 > [4.4 시나리오 대화모델](https://github.com/gigagenieDmt/DialogKit-deploymentGuide/wiki/4.4.-%EC%8B%9C%EB%82%98%EB%A6%AC%EC%98%A4-%EB%8C%80%ED%99%94%EB%AA%A8%EB%8D%B8)
-
+-->
 [5. 시험 환경 및 운영 환경 배포](https://github.com/gigagenieDmt/DialogKit-deploymentGuide/wiki/5.-%EC%8B%9C%ED%97%98-%ED%99%98%EA%B2%BD-%EB%B0%8F-%EC%9A%B4%EC%98%81-%ED%99%98%EA%B2%BD-%EB%B0%B0%ED%8F%AC)
 
 [6. 통합 시험](https://github.com/gigagenieDmt/DialogKit-deploymentGuide/wiki/6.-%ED%86%B5%ED%95%A9-%EC%8B%9C%ED%97%98)
