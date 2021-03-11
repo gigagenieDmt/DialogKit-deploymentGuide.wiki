@@ -24,8 +24,4 @@
 
 [6. 통합 시험](https://github.com/gigagenieDmt/DialogKit-deploymentGuide/wiki/6.-%ED%86%B5%ED%95%A9-%EC%8B%9C%ED%97%98)
 
-[7. 통합 시험](https://github.com/gigagenieDmt/DialogKit-deploymentGuide/wiki/6.-%ED%86%B5%ED%95%A9-%EC%8B%9C%ED%97%98)
-
-[8. 통합 시험](https://github.com/gigagenieDmt/DialogKit-deploymentGuide/wiki/6.-%ED%86%B5%ED%95%A9-%EC%8B%9C%ED%97%98)
-
 [9. FAQ (자주 묻는 질문)](https://github.com/gigagenieDmt/DialogKit-deploymentGuide/wiki/7.-FAQ-(%EC%9E%90%EC%A3%BC-%EB%AC%BB%EB%8A%94-%EC%A7%88%EB%AC%B8))
